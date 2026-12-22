@@ -31,18 +31,33 @@ export default function Contact() {
     fetch(profile.api.replace(/\/api\/contact$/, "/api/health"), { mode: "cors" }).catch(() => {});
   }, []);
 
-  const submit = async (e) => {
-    e.preventDefault();
-    setState("sending");
+  // Route 1: email forwarding over HTTPS (FormSubmit). Route 2: my own API, which also stores
+  // the message when its database is up. Either one succeeding counts as delivered.
+  const viaForwarder = async () => {
+    const r = await axios.post(profile.formEndpoint, {
+      name: form.name, email: form.email, message: form.message,
+      _subject: `Portfolio message from ${form.name}`, _template: "table", _captcha: "false",
+    }, { timeout: 20000, headers: { Accept: "application/json" } });
+    return String(r.data?.success) === "true";
+  };
+  const viaApi = async () => {
     for (let attempt = 0; attempt < 2; attempt++) {
       try {
         const r = await axios.post(profile.api, form, { timeout: 60000 });
-        if (r.status >= 200 && r.status < 300) { setState("sent"); setForm({ name: "", email: "", message: "" }); return; }
+        if (r.status >= 200 && r.status < 300) return true;
       } catch (err) {
-        if (err.response && err.response.status < 500) break; // bad input: retrying won't help
+        if (err.response && err.response.status < 500) return false; // bad input: retrying won't help
       }
     }
-    setState("error");
+    return false;
+  };
+
+  const submit = async (e) => {
+    e.preventDefault();
+    setState("sending");
+    const ok = await viaForwarder().catch(() => false) || await viaApi();
+    if (ok) { setState("sent"); setForm({ name: "", email: "", message: "" }); }
+    else setState("error");
   };
 
   const channels = [
@@ -100,7 +115,7 @@ export default function Contact() {
               </label>
               <button type="submit" disabled={state === "sending"}
                 className="group flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-400 via-violet-400 to-pink-400 py-3.5 font-bold text-black transition hover:brightness-110 disabled:opacity-60">
-                {state === "sending" ? <><Loader2 size={18} className="animate-spin" /> Sending… (the server may take a moment to wake up)</> : <>Send message <Send size={17} className="transition group-hover:translate-x-1" /></>}
+                {state === "sending" ? <><Loader2 size={18} className="animate-spin" /> Sending…</> : <>Send message <Send size={17} className="transition group-hover:translate-x-1" /></>}
               </button>
               <AnimatePresence>
                 {state === "sent" && (

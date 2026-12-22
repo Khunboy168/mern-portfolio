@@ -17,6 +17,8 @@ export const profile = {
   },
   cv: "/Sin-Khun-CV.html",
   api: "https://khun-portfolio-api.onrender.com/api/contact",
+  // Email forwarding over HTTPS (Render's free plan blocks outgoing mail). Needs a one-time activation click from the inbox.
+  formEndpoint: "https://formsubmit.co/ajax/ks9397235@gmail.com",
 };
 
 export const collections = [
