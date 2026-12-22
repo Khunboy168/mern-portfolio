@@ -1,0 +1,96 @@
+export const profile = {
+  name: "Sin Khun",
+  short: "Khun",
+  khmer: "ស៊ិន ឃុន",
+  location: "Phnom Penh, Cambodia",
+  roles: ["AI Engineer", "Full-Stack Developer", "Security Engineer"],
+  intro:
+    "I build AI, web and security tools for real problems in Cambodia: from rice-yield forecasts and a Khmer handwriting reader to a two-currency shop till and a scam-message checker. Everything you see here is live and can be tried in your browser.",
+  email: "ks9397235@gmail.com",
+  phone: "+855 97 587 5054",
+  links: {
+    github: "https://github.com/Khunboy168",
+    linkedin: "https://www.linkedin.com/in/sin-khun-1a5a7a375",
+    telegram: "https://t.me/PSKNE1",
+    whatsapp: "https://wa.me/855975875054",
+    huggingface: "https://huggingface.co/khunpsk",
+  },
+  cv: "/Sin-Khun-CV.html",
+  api: "https://khun-portfolio-api.onrender.com/api/contact",
+};
+
+export const collections = [
+  {
+    id: "ai",
+    title: "AI for Cambodia",
+    count: 13,
+    blurb: "One project for each course of the IBM AI Engineering certificate: machine learning, deep learning, NLP, fine-tuning, RLHF, RAG and agents.",
+    live: "https://khunpsk-ai-for-cambodia.static.hf.space",
+    img: "/shots/ai-site.jpg",
+    accent: "from-cyan-400 to-sky-500",
+  },
+  {
+    id: "fullstack",
+    title: "Full-Stack for Cambodia",
+    count: 5,
+    blurb: "Five Django + React apps for shops, clinics, schools, local producers and shop owners. The real servers run inside your browser.",
+    live: "https://khunpsk-full-stack-cambodia.static.hf.space",
+    img: "/shots/fs-site.jpg",
+    accent: "from-violet-400 to-fuchsia-500",
+  },
+  {
+    id: "cyber",
+    title: "Cyber Security for Cambodia",
+    count: 5,
+    blurb: "Five defensive tools: scam messages, fake KHQR codes, account takeover, a hacking lab with a website scanner, and server-log break-in detection.",
+    live: "https://khunpsk-cyber-security-cambodia.static.hf.space",
+    img: "/shots/cyber-site.jpg",
+    accent: "from-emerald-400 to-teal-500",
+  },
+];
+
+export const skills = [
+  {
+    title: "AI & Machine Learning",
+    icon: "brain",
+    items: ["Python", "scikit-learn", "TensorFlow / Keras", "PyTorch", "Transformers", "LoRA / QLoRA", "RLHF & DPO", "LangChain / LangGraph", "RAG", "ONNX", "Ollama"],
+  },
+  {
+    title: "Full-Stack Web",
+    icon: "layers",
+    items: ["React", "Next.js", "Angular", "Tailwind CSS", "Django + DRF", "Node / Express", "Laravel / PHP", "FastAPI", "PostgreSQL", "MySQL", "MongoDB"],
+  },
+  {
+    title: "Cyber Security",
+    icon: "shield",
+    items: ["Ethical hacking (CEH v12)", "OWASP Top 10", "Vulnerability assessment", "Log analysis & MITRE ATT&CK", "Secure coding", "Network security", "Kali Linux"],
+  },
+  {
+    title: "Tools & Delivery",
+    icon: "wrench",
+    items: ["Git & GitHub Actions", "Docker", "Linux", "Vercel / Render", "Hugging Face Spaces", "Pyodide / WebAssembly", "Flutter", "Roblox / Luau"],
+  },
+];
+
+export const marquee = [
+  "Python", "PyTorch", "TensorFlow", "Transformers", "LangChain", "React", "Next.js", "Django", "Laravel", "Node.js",
+  "FastAPI", "PostgreSQL", "MongoDB", "Docker", "Tailwind", "ONNX", "Pyodide", "Flutter", "Kali Linux", "OWASP",
+];
+
+export const journey = [
+  { date: "Oct 2024", title: "Network & Cybersecurity Foundation", text: "SALA CYBER certification: where the security path started." },
+  { date: "Jul 2025", title: "Laravel & ethical hacking", text: "Mastering Laravel and PHP (Board Infinity), and HackerX Ethical Hacking & Cybersecurity." },
+  { date: "Aug 2025", title: "Certified Ethical Hacking (v12)", text: "Four-course LearnKarts specialization on Coursera." },
+  { date: "Nov 2025", title: "Meta Front-End & Full-Stack", text: "Meta Front-End Developer, Meta React, and the 10-course Meta Full-Stack Developer specialization." },
+  { date: "Mar–Apr 2026", title: "Google AI", text: "Google AI Professional Certificate, Google AI (7 courses) and Gemini Certified Student." },
+  { date: "Apr 2026", title: "Cisco Ethical Hacker", text: "Cisco Networking Academy Ethical Hacker course completed." },
+  { date: "Dec 2026", title: "23 live projects for Cambodia", text: "13 AI projects (IBM AI Engineering), 5 full-stack apps and 5 cyber-security tools, all published with live demos." },
+];
+
+export const sections = [
+  { id: "work", label: "Work" },
+  { id: "projects", label: "Projects" },
+  { id: "certificates", label: "Certificates" },
+  { id: "about", label: "About" },
+  { id: "contact", label: "Contact" },
+];

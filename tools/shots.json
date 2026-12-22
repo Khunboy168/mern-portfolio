@@ -1,0 +1,120 @@
+[
+ {
+  "slug": "ai-sraecast",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/01-sraecast.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-denguewatch",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/02-denguewatch.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-cassavaguard",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/03-cassavaguard.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-fair-loan-check",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/04-fair-loan-check.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-aksar",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/05-aksar.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-preywatch",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/06-preywatch.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-khmertext-kit",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/07-khmertext-kit.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-spean",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/08-spean.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-scamshield-kh",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/09-scamshield-kh.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-khmer-news-lens",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/10-khmer-news-lens.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-kru-ai",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/11-kru-ai.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-kasekor-agent",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/12-kasekor-agent.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-chbab-bot",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/projects/13-chbab-bot.html",
+  "wait": 4000,
+  "scroll": 380
+ },
+ {
+  "slug": "ai-site",
+  "url": "https://khunpsk-ai-for-cambodia.static.hf.space/",
+  "wait": 3000
+ },
+ {
+  "slug": "fs-site",
+  "url": "https://khunpsk-full-stack-cambodia.static.hf.space/",
+  "wait": 3000
+ },
+ {
+  "slug": "cyber-site",
+  "url": "https://khunpsk-cyber-security-cambodia.static.hf.space/",
+  "wait": 3000
+ },
+ {
+  "slug": "attendance",
+  "url": "https://attendance-management-system-umber.vercel.app",
+  "wait": 3500
+ },
+ {
+  "slug": "setec-site",
+  "url": "https://sin-khun-sw-15-io.vercel.app",
+  "wait": 3500
+ },
+ {
+  "slug": "yaikh",
+  "url": "https://yaikh.com",
+  "wait": 5000
+ },
+ {
+  "slug": "og",
+  "url": "http://localhost:5190/",
+  "wait": 4500,
+  "width": 1200,
+  "height": 630,
+  "scale": 1,
+  "quality": 85,
+  "out": "client/public/og.jpg"
+ }
+]
