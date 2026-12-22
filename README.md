@@ -2,7 +2,7 @@
 
 Live: **https://mern-portfolio-swart-ten.vercel.app**
 
-A single-page portfolio for my AI, full-stack and cyber-security work: 42 projects (25 with a live or recorded demo) and 16 certificates.
+A single-page portfolio for my AI, full-stack and cyber-security work: 42 projects (25 with a live or recorded demo) and 18 certificates.
 
 ## What's inside
 

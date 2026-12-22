@@ -20,13 +20,30 @@ app.get('/', (req, res) => {
     res.send('MERN Portfolio API is running...');
 });
 
-// Configure Nodemailer Transporter
+// Configure Nodemailer Transporter (short timeouts so a blocked mail port fails fast)
 const transporter = nodemailer.createTransport({
     service: 'gmail',
     auth: {
         user: process.env.EMAIL_USER,
         pass: process.env.EMAIL_PASS
+    },
+    connectionTimeout: 8000,
+    greetingTimeout: 8000,
+    socketTimeout: 10000
+});
+const emailConfigured = () => Boolean(process.env.EMAIL_USER && process.env.EMAIL_PASS);
+const dbReady = () => mongoose.connection.readyState === 1;
+
+// Health check: says what works, never any secret
+app.get('/api/health', async (req, res) => {
+    let smtp = 'not configured';
+    if (emailConfigured()) {
+        smtp = await Promise.race([
+            transporter.verify().then(() => 'ok', (e) => 'error: ' + (e.code || e.message || 'unknown')),
+            new Promise((r) => setTimeout(() => r('timeout'), 9000))
+        ]);
     }
+    res.json({ ok: true, db: dbReady() ? 'connected' : 'not connected', email: smtp });
 });
 
 // Escape text before it goes into the HTML email, so a visitor can't inject markup or links
@@ -42,9 +59,12 @@ app.post('/api/contact', async (req, res) => {
             return res.status(400).json({ success: false, message: 'Please give your name, a valid email and a message.' });
         }
         
-        // Save to Database
-        const newContact = new Contact({ name, email, message });
-        await newContact.save();
+        // Save to the database when it is connected; never let it block the email
+        let saved = false;
+        if (dbReady()) {
+            try { await new Contact({ name, email, message }).save(); saved = true; }
+            catch (e) { console.error('DB save failed:', e.message); }
+        }
 
         // Send Email Notification
         const mailOptions = {
@@ -61,13 +81,17 @@ app.post('/api/contact', async (req, res) => {
             `
         };
 
-        // Only try to send email if credentials exist
-        if (process.env.EMAIL_USER && process.env.EMAIL_PASS) {
-            await transporter.sendMail(mailOptions);
+        let emailed = false;
+        if (emailConfigured()) {
+            try { await transporter.sendMail(mailOptions); emailed = true; }
+            catch (e) { console.error('Email failed:', e.code || e.message); }
         } else {
             console.log("Email not sent: EMAIL_USER or EMAIL_PASS missing in .env");
         }
 
+        if (!saved && !emailed) {
+            return res.status(503).json({ success: false, message: 'Message could not be delivered right now.' });
+        }
         res.status(201).json({ success: true, message: 'Message sent successfully!' });
     } catch (error) {
         console.error('Contact error:', error);
@@ -76,7 +100,8 @@ app.post('/api/contact', async (req, res) => {
 });
 
 // Connect to MongoDB
-mongoose.connect(process.env.MONGODB_URI)
+mongoose.set('bufferCommands', false);
+mongoose.connect(process.env.MONGODB_URI, { serverSelectionTimeoutMS: 8000 })
     .then(() => console.log('MongoDB Connected'))
     .catch(err => console.log('MongoDB Connection Error:', err));
 

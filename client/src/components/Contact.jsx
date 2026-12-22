@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import axios from "axios";
 import { AnimatePresence, motion } from "framer-motion";
 import { Check, Copy, Loader2, Mail, Phone, Send } from "lucide-react";
@@ -25,16 +25,24 @@ export default function Contact() {
   const [state, setState] = useState("idle"); // idle | sending | sent | error
   const set = (k) => (e) => setForm({ ...form, [k]: e.target.value });
 
+  // The free server sleeps when idle and needs up to a minute to wake.
+  // Wake it as soon as someone opens the site, so it is ready by the time they write.
+  useEffect(() => {
+    fetch(profile.api.replace(/\/api\/contact$/, "/api/health"), { mode: "cors" }).catch(() => {});
+  }, []);
+
   const submit = async (e) => {
     e.preventDefault();
     setState("sending");
-    try {
-      const r = await axios.post(profile.api, form, { timeout: 45000 }); // a free server can take ~30 s to wake up
-      if (r.status >= 200 && r.status < 300) { setState("sent"); setForm({ name: "", email: "", message: "" }); }
-      else setState("error");
-    } catch {
-      setState("error");
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const r = await axios.post(profile.api, form, { timeout: 60000 });
+        if (r.status >= 200 && r.status < 300) { setState("sent"); setForm({ name: "", email: "", message: "" }); return; }
+      } catch (err) {
+        if (err.response && err.response.status < 500) break; // bad input: retrying won't help
+      }
     }
+    setState("error");
   };
 
   const channels = [
