@@ -91,8 +91,25 @@ export const journey = [
   { date: "Dec 2026", title: "23 live projects for Cambodia", text: "13 AI projects (IBM AI Engineering), 5 full-stack apps and 5 cyber-security tools, all published with live demos." },
 ];
 
+export const services = [
+  { icon: "Bot", title: "AI chatbots & assistants", text: "A chatbot for your website or Telegram that answers from your own documents, prices or policies, and hands hard questions to a person.", tags: ["RAG", "LangChain", "Telegram"], proof: ["chbab", "chumnuoy", "kasekor"] },
+  { icon: "BrainCircuit", title: "Custom AI models", text: "Prediction, image recognition and Khmer-language models trained on your data, delivered as a simple web page your team can use.", tags: ["PyTorch", "Keras", "scikit-learn"], proof: ["cassavaguard", "aksar", "scamshield"] },
+  { icon: "Store", title: "Business web apps", text: "POS, stock, booking, school and clinic systems with logins, roles, reports and two currencies (USD and riel).", tags: ["React", "Django", "Laravel"], proof: ["hangpos", "sala", "sokhacare"] },
+  { icon: "Globe", title: "Websites & landing pages", text: "Fast, modern websites that look good on phones and are easy to find on Google, in Khmer or English.", tags: ["React", "Next.js", "SEO"], proof: ["yaikh", "phsar", "setec-site"] },
+  { icon: "ShieldCheck", title: "Website security checks", text: "A check of your own website or app for common weaknesses (OWASP Top 10), with a plain-language report and fixes.", tags: ["OWASP", "Pen testing", "Hardening"], proof: ["robang", "yam", "kampeng"] },
+  { icon: "Workflow", title: "Automation & integrations", text: "Connect your tools: APIs, dashboards, Telegram bots, IoT data and scheduled reports, so repetitive work runs by itself.", tags: ["APIs", "IoT", "Bots"], proof: ["ecoboard", "camhub", "media-post"] },
+];
+
+export const process = [
+  { icon: "MessageCircle", title: "Talk", text: "Tell me the problem on Telegram, WhatsApp or email, in Khmer or English." },
+  { icon: "FileText", title: "Plan & quote", text: "You get a short written plan, timeline and fixed price before any work starts." },
+  { icon: "Rocket", title: "Build & demo", text: "Regular demos you can click through, so you see progress and can change direction early." },
+  { icon: "LifeBuoy", title: "Launch & handover", text: "Deployed live, with the code, a short guide and help after launch." },
+];
+
 export const sections = [
   { id: "work", label: "Work" },
+  { id: "services", label: "Services" },
   { id: "projects", label: "Projects" },
   { id: "certificates", label: "Certificates" },
   { id: "about", label: "About" },

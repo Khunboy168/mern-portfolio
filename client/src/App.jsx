@@ -5,6 +5,7 @@ import Nav, { CommandPalette } from "./components/Nav";
 import Hero from "./components/Hero";
 import Collections from "./components/Collections";
 import Projects from "./components/Projects";
+import Services from "./components/Services";
 import Certificates from "./components/Certificates";
 import About from "./components/About";
 import Contact from "./components/Contact";
@@ -81,6 +82,7 @@ export default function App() {
       <main className="relative z-[2]">
         <Hero stats={stats} />
         <Collections />
+        <Services onOpen={openProject} />
         <Projects openId={openId} onOpenChange={setOpenId} />
         <Certificates />
         <About />
