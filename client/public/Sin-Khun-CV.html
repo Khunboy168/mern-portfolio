@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sin Khun - Professional Resume</title>
+    <title>Sin Khun · CV · AI Engineer, Full-Stack Developer & Security</title>
     <style>
         /* Base Styles & Print Overrides */
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
@@ -222,26 +222,56 @@
             .page { box-shadow: none; max-width: 100%; margin: 0; width: 100%; min-height: 100vh; }
             .sidebar { background-color: #0f172a !important; }
         }
+
+        .role { line-height: 1.6; }
+        .sidebar { gap: 30px; }
+        .main-content { gap: 28px; }
+        .skill-group { font-size: 11px; color: #94a3b8; text-transform: uppercase; font-weight: 600; margin: 12px 0 6px; }
+        .skill-group:first-child { margin-top: 0; }
+        .stat-row { display: flex; gap: 10px; margin-top: 14px; }
+        .stat { flex: 1; background: #f1f5f9; border-radius: 8px; padding: 10px; text-align: center; }
+        .stat b { display: block; font-size: 22px; color: #0f172a; }
+        .stat span { font-size: 11px; color: #64748b; text-transform: uppercase; letter-spacing: .5px; }
+        .mini-list { margin: 6px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.6; color: #475569; }
+        .mini-list b { color: #0f172a; }
+        .cert-year { font-size: 12px; font-weight: 700; color: #06b6d4; margin: 10px 0 2px; }
+        .cert-list { line-height: 1.6; }
+        .cert-list a { color: #06b6d4; font-size: 12px; text-decoration: none; }
+        .toolbar { max-width: 900px; margin: 0 auto 16px; display: flex; justify-content: flex-end; gap: 10px; }
+        .toolbar a, .toolbar button { font: 600 13px Inter, sans-serif; padding: 9px 16px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; cursor: pointer; text-decoration: none; }
+        .toolbar .primary { background: #0f172a; color: #fff; border-color: #0f172a; }
+        .project-item { break-inside: avoid; }
+        @media print { .content-section h2 { break-after: avoid; page-break-after: avoid; } .toolbar { display: none; } .page { min-height: 0; zoom: .84; } body { width: 210mm; } .content-section { break-inside: auto; } @page { size: A4; margin: 0; } }
+        @media screen and (max-width: 760px) { .page { flex-direction: column; } .sidebar, .main-content { width: 100%; } .toolbar { padding: 0 12px; } }
     </style>
 </head>
 <body>
+    <div class="toolbar">
+        <a href="/">← Portfolio</a>
+        <a href="/Sin-Khun-CV.pdf" download>Download PDF</a>
+        <button class="primary" onclick="window.print()">Print</button>
+    </div>
     <div class="page">
         <!-- Sidebar -->
         <div class="sidebar">
             <div class="profile-container">
-                <img src="profile.JPG" alt="Sin Khun" class="profile-image">
+                <img src="/khun.webp" alt="Sin Khun" class="profile-image">
                 <h1 class="name">Sin Khun</h1>
-                <p class="role">Full-Stack Developer</p>
+                <p class="role">AI Engineer<br>Full-Stack Developer<br>Security Engineer</p>
             </div>
 
             <div class="sidebar-section">
                 <h3>Contact</h3>
                 <div class="contact-item">
+                    <span class="contact-label">Portfolio</span>
+                    <span class="contact-value"><a href="https://mern-portfolio-swart-ten.vercel.app">mern-portfolio-swart-ten.vercel.app</a></span>
+                </div>
+                <div class="contact-item">
                     <span class="contact-label">Email</span>
                     <span class="contact-value"><a href="mailto:ks9397235@gmail.com">ks9397235@gmail.com</a></span>
                 </div>
                 <div class="contact-item">
-                    <span class="contact-label">Phone & WhatsApp</span>
+                    <span class="contact-label">Phone &amp; WhatsApp</span>
                     <span class="contact-value">+855 97 587 5054</span>
                 </div>
                 <div class="contact-item">
@@ -252,20 +282,37 @@
                     <span class="contact-label">LinkedIn</span>
                     <span class="contact-value"><a href="https://linkedin.com/in/sin-khun-1a5a7a375">linkedin.com/in/sin-khun-1a5a7a375</a></span>
                 </div>
+                <div class="contact-item">
+                    <span class="contact-label">GitHub</span>
+                    <span class="contact-value"><a href="https://github.com/Khunboy168">github.com/Khunboy168</a></span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-label">Location</span>
+                    <span class="contact-value">Phnom Penh, Cambodia</span>
+                </div>
             </div>
 
             <div class="sidebar-section">
-                <h3>Core Skills</h3>
+                <h3>Skills</h3>
+                <p class="skill-group">AI &amp; Machine Learning</p>
                 <div class="skills-list">
-                    <span class="skill-badge">React.js</span>
-                    <span class="skill-badge">Node.js</span>
-                    <span class="skill-badge">Laravel (PHP)</span>
+                    <span class="skill-badge">Python</span><span class="skill-badge">PyTorch</span><span class="skill-badge">TensorFlow / Keras</span>
+                    <span class="skill-badge">scikit-learn</span><span class="skill-badge">Transformers</span><span class="skill-badge">LoRA / QLoRA</span>
+                    <span class="skill-badge">RLHF &amp; DPO</span><span class="skill-badge">LangChain / LangGraph</span><span class="skill-badge">RAG</span>
+                    <span class="skill-badge">AI agents</span><span class="skill-badge">ONNX</span>
+                </div>
+                <p class="skill-group">Full-Stack Web</p>
+                <div class="skills-list">
+                    <span class="skill-badge">React</span><span class="skill-badge">Next.js</span><span class="skill-badge">Django + DRF</span>
+                    <span class="skill-badge">Node / Express</span><span class="skill-badge">Laravel / PHP</span><span class="skill-badge">FastAPI</span>
+                    <span class="skill-badge">PostgreSQL</span><span class="skill-badge">MySQL</span><span class="skill-badge">MongoDB</span>
                     <span class="skill-badge">Tailwind CSS</span>
-                    <span class="skill-badge">Cybersecurity</span>
-                    <span class="skill-badge">MongoDB</span>
-                    <span class="skill-badge">MySQL</span>
-                    <span class="skill-badge">IoT Integration</span>
-                    <span class="skill-badge">REST APIs</span>
+                </div>
+                <p class="skill-group">Security &amp; Tools</p>
+                <div class="skills-list">
+                    <span class="skill-badge">Ethical hacking</span><span class="skill-badge">OWASP Top 10</span><span class="skill-badge">Log analysis</span>
+                    <span class="skill-badge">MITRE ATT&amp;CK</span><span class="skill-badge">Docker</span><span class="skill-badge">Linux</span>
+                    <span class="skill-badge">Git / CI</span><span class="skill-badge">IoT integration</span>
                 </div>
             </div>
 
@@ -273,72 +320,128 @@
                 <h3>Education</h3>
                 <div class="education-item">
                     <p class="education-degree">B.Sc. Information Technology</p>
-                    <p class="education-school">Setec Institute • Year 2 Student</p>
+                    <p class="education-school">SETEC Institute, Phnom Penh · in progress</p>
                 </div>
+            </div>
+
+            <div class="sidebar-section">
+                <h3>Languages</h3>
+                <div class="contact-item"><span class="contact-value">Khmer (native) · English</span></div>
             </div>
         </div>
 
         <!-- Main Content -->
         <div class="main-content">
-            
+
             <div class="content-section">
                 <h2>Profile</h2>
                 <p class="summary-text">
-                    Highly adaptable and security-focused Full-Stack Developer with 3+ years of practical experience building scalable web applications. Specialized in the MERN stack (MongoDB, Express, React, Node.js) and PHP/Laravel ecosystems. Proven expertise in integrating complex IoT hardware systems into dynamic web dashboards and conducting robust cybersecurity vulnerability assessments. Passionate about delivering premium UI/UX interfaces while maintaining strict backend security protocols.
+                    Developer from Phnom Penh with 3+ years of hands-on work across AI engineering, full-stack web development and cyber security.
+                    I build tools for real problems in Cambodia and publish them with live demos: 13 AI projects (one per course of the IBM AI Engineering path),
+                    5 Django + React apps and 5 defensive security tools. At work I build smart-factory software for garment manufacturing:
+                    IoT dashboards, camera systems and AI assistants. I care about honest results, secure code and interfaces people can actually use.
                 </p>
+                <div class="stat-row">
+                    <div class="stat"><b>42</b><span>Projects</span></div>
+                    <div class="stat"><b>25</b><span>Live demos</span></div>
+                    <div class="stat"><b>16</b><span>Certificates</span></div>
+                </div>
             </div>
 
             <div class="content-section">
-                <h2>Notable Projects</h2>
-                
+                <h2>Featured Projects</h2>
+
                 <div class="project-item">
                     <div class="project-header">
-                        <h3 class="project-title">Eco-Board IoT Dashboard</h3>
-                        <a href="https://ym.yaikh.com" class="project-link">ym.yaikh.com</a>
+                        <h3 class="project-title">AI for Cambodia · 13 projects</h3>
+                        <a href="https://khunpsk-ai-for-cambodia.static.hf.space" class="project-link">Live demos ↗</a>
                     </div>
-                    <p class="project-tech">Laravel • PHP • MySQL • Hardware Integration</p>
+                    <p class="project-tech">Python • scikit-learn • Keras • PyTorch • Transformers • LoRA • DPO • LangChain • RAG • ONNX</p>
                     <ul class="project-bullets">
-                        <li>Architected an enterprise-level factory management system mapping physical hardware to digital web interfaces.</li>
-                        <li>Implemented real-time worker line scanning logic for industrial efficiency tracking and analytics.</li>
-                        <li>Designed complex relational database schemas in MySQL to process high-volume IoT hardware data streams.</li>
+                        <li>One project per IBM AI Engineering course, each on real Cambodian data: rice-yield and flood risk, dengue early warning, cassava leaf disease, fair loan checks, forest loss from satellite images.</li>
+                        <li>Khmer language work: handwritten Khmer reader (CNN), Khmer tokenizer, Khmer–English translation, scam-SMS detector, news classifier fine-tuned with LoRA/QLoRA.</li>
+                        <li>A maths tutor tuned with SFT, a reward model and DPO; a LangChain farm agent; a labour-law RAG bot that cites articles.</li>
+                        <li>Ten demos run fully in the browser (models exported to ONNX/JSON) on a free Hugging Face Space; results reported honestly against baselines.</li>
                     </ul>
                 </div>
 
                 <div class="project-item">
                     <div class="project-header">
-                        <h3 class="project-title">Yaikh AI Dashboard</h3>
-                        <a href="https://yaikh.com" class="project-link">yaikh.com</a>
+                        <h3 class="project-title">Full-Stack for Cambodia · 5 apps</h3>
+                        <a href="https://khunpsk-full-stack-cambodia.static.hf.space" class="project-link">Live demos ↗</a>
                     </div>
-                    <p class="project-tech">React.js • Tailwind CSS • Framer Motion</p>
+                    <p class="project-tech">Django 5 • DRF • JWT • React 19 • Vite • Formik/Yup • Pyodide (WebAssembly)</p>
                     <ul class="project-bullets">
-                        <li>Developed a premium, glassmorphism-styled dashboard tailored for high-end corporate environments.</li>
-                        <li>Integrated advanced AI chatbot logic and modular 3D animations to drastically enhance user engagement.</li>
-                        <li>Refactored legacy monolithic JavaScript code into highly modular, scalable, and reusable React components.</li>
+                        <li>HangPOS (two-currency shop till with KHQR and shift cash counts), SokhaCare (health-centre register and vaccine follow-up), Sala (roll call, report cards, dropout warnings), Phsar (multi-seller market with cash on delivery).</li>
+                        <li>Chumnuoy: an AI assistant that reads shop data through tools and proposes changes a manager must approve.</li>
+                        <li>Server-side money math, row locks against overselling, role-based access; the real Django servers run in the visitor's browser.</li>
                     </ul>
                 </div>
 
                 <div class="project-item">
                     <div class="project-header">
-                        <h3 class="project-title">Academic & Open Source Projects</h3>
-                        <a href="https://github.com/Khunboy168" class="project-link">GitHub Profile</a>
+                        <h3 class="project-title">Cyber Security for Cambodia · 5 tools</h3>
+                        <a href="https://khunpsk-cyber-security-cambodia.static.hf.space" class="project-link">Live demos ↗</a>
                     </div>
-                    <p class="project-tech">PHP • JavaScript • React • Algorithms</p>
+                    <p class="project-tech">Python • React • Pyodide • OWASP • MITRE ATT&amp;CK • GitHub Actions</p>
                     <ul class="project-bullets">
-                        <li>Developed various full-stack applications and utilities as part of university coursework at Setec Institute.</li>
-                        <li>Maintain an active GitHub profile showcasing continuous learning and practical implementation of new technologies.</li>
+                        <li>Prayat (scam-message checker), Pinit (fake KHQR detector), Kampeng (account-takeover protection with k-anonymity breach checks).</li>
+                        <li>Robang: a hacking lab with a practice shop and a website scanner that grades real weaknesses.</li>
+                        <li>Yam: finds brute force, password spraying and web attacks in server logs, maps them to MITRE ATT&amp;CK and writes block rules.</li>
                     </ul>
                 </div>
+            </div>
+
+            <div class="content-section">
+                <h2>Industry Work</h2>
+                <div class="project-item">
+                    <div class="project-header">
+                        <h3 class="project-title">YAIKH smart-factory platform</h3>
+                        <a href="https://yaikh.com" class="project-link">yaikh.com ↗</a>
+                    </div>
+                    <p class="project-tech">Laravel • PHP • MySQL • React • Next.js • LangGraph • FastAPI • Flutter • IoT</p>
+                    <ul class="project-bullets">
+                        <li><b>Eco-Board IoT platform:</b> modular Laravel system for factory management (HR, quality, e-invoice, vehicle booking, IoT dashboards) with real-time worker line scanning.</li>
+                        <li><b>YAIKH AI dashboard and website:</b> premium React front end with an AI chatbot and animated 3D touches.</li>
+                        <li><b>YAI-Bot</b> (team): multi-agent LangGraph assistant for staff; <b>CamHub:</b> camera hub with recording and AI alerts; <b>Y IE app:</b> Flutter app for operation-video time studies.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="content-section">
+                <h2>Other Projects</h2>
+                <ul class="mini-list">
+                    <li><b>Khmouch Prek</b> — co-op Khmer folk-horror game on Roblox (Luau), prologue and five chapters.</li>
+                    <li><b>Agentic Terminal</b> — local AI IDE for Windows on VSCodium with Ollama or cloud models.</li>
+                    <li><b>Second Brain Content AI</b> — local pipeline that writes, illustrates, narrates and edits short videos.</li>
+                    <li><b>Khmer Voice Lab</b>, <b>AI-Vision</b>, <b>SK Tech Platform</b>, <b>OmniKhun</b> security labs, plus coursework apps in Angular, React and Laravel.</li>
+                </ul>
             </div>
 
             <div class="content-section">
                 <h2>Certifications</h2>
+                <p class="cert-year">2026</p>
                 <ul class="cert-list">
-                    <li><strong>Certified Ethical Hacker</strong> — Cisco Networking Academy</li>
-                    <li><strong>Meta Full-Stack Web Developer</strong> — Meta</li>
-                    <li><strong>Google AI Professional</strong> — Google</li>
-                    <li><strong>PHP & Laravel Framework Specialist</strong> — Board Infinity</li>
-                    <li><strong>Network & Cybersecurity Foundation</strong> — SALA CYBER</li>
-                    <li><strong>Gemini Certified Student</strong> — Google</li>
+                    <li><strong>Google Cloud AI Agents: From Foundations to Enterprise Scale</strong> — Google Cloud, Dec 2026 · <a href="https://coursera.org/verify/professional-cert/A43H1TYHCBWJ">verify</a></li>
+                    <li><strong>Introduction to Deep Learning &amp; Neural Networks with Keras</strong> — IBM, Nov 2026 · <a href="https://coursera.org/verify/UX7S16M0XKFS">verify</a></li>
+                    <li><strong>Ethical Hacker</strong> — Cisco Networking Academy, Apr 2026</li>
+                    <li><strong>Google AI Professional Certificate</strong> — Google, Apr 2026 · <a href="https://www.credly.com/go/vNtdhypR">verify</a></li>
+                    <li><strong>Google AI</strong> (7 courses) — Google, Mar 2026 · <a href="https://coursera.org/verify/professional-cert/1QDN91SOWYOP">verify</a></li>
+                    <li><strong>Gemini Certified Student</strong> — Google for Education, Mar 2026</li>
+                </ul>
+                <p class="cert-year">2025</p>
+                <ul class="cert-list">
+                    <li><strong>Meta Full-Stack Developer</strong> (10 courses) — Meta, Nov 2025 · <a href="https://coursera.org/verify/specialization/DELMQZP104N3">verify</a></li>
+                    <li><strong>Meta Front-End Developer</strong> (9 courses) — Meta, Nov 2025 · <a href="https://coursera.org/verify/professional-cert/ICEEE68A10Y7">verify</a></li>
+                    <li><strong>Meta React</strong> — Meta, Nov 2025 · <a href="https://coursera.org/verify/specialization/I93UX3LINTLC">verify</a></li>
+                    <li><strong>Certified Ethical Hacking (v12)</strong> — LearnKarts, Aug 2025 · <a href="https://coursera.org/verify/specialization/0DN042WIF7RM">verify</a></li>
+                    <li><strong>Ethical Hacking &amp; Cybersecurity</strong> — HackerX, Jul 2025</li>
+                    <li><strong>Master Full-Stack Web Development with Laravel &amp; PHP</strong> — Board Infinity, Jul 2025 · <a href="https://coursera.org/verify/9D86MX43OYAE">verify</a></li>
+                </ul>
+                <p class="cert-year">Earlier</p>
+                <ul class="cert-list">
+                    <li><strong>Network &amp; Cybersecurity Foundation</strong> — SALA CYBER, Oct 2024</li>
+                    <li><strong>React Development</strong> — Master IT</li>
                 </ul>
             </div>
 

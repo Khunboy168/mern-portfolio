@@ -53,7 +53,7 @@ export const skills = [
   {
     title: "AI & Machine Learning",
     icon: "brain",
-    items: ["Python", "scikit-learn", "TensorFlow / Keras", "PyTorch", "Transformers", "LoRA / QLoRA", "RLHF & DPO", "LangChain / LangGraph", "RAG", "ONNX", "Ollama"],
+    items: ["Python", "scikit-learn", "TensorFlow / Keras", "PyTorch", "Transformers", "LoRA / QLoRA", "RLHF & DPO", "LangChain / LangGraph", "RAG", "AI agents (Gemini, Vertex AI)", "ONNX", "Ollama"],
   },
   {
     title: "Full-Stack Web",
@@ -84,6 +84,8 @@ export const journey = [
   { date: "Nov 2025", title: "Meta Front-End & Full-Stack", text: "Meta Front-End Developer, Meta React, and the 10-course Meta Full-Stack Developer specialization." },
   { date: "Mar–Apr 2026", title: "Google AI", text: "Google AI Professional Certificate, Google AI (7 courses) and Gemini Certified Student." },
   { date: "Apr 2026", title: "Cisco Ethical Hacker", text: "Cisco Networking Academy Ethical Hacker course completed." },
+  { date: "Nov 2026", title: "IBM Deep Learning with Keras", text: "Introduction to Deep Learning & Neural Networks with Keras, part of the IBM AI Engineering path." },
+  { date: "Dec 2026", title: "Google Cloud AI Agents", text: "12-course professional certificate: building, deploying and orchestrating AI agents on Google Cloud." },
   { date: "Dec 2026", title: "23 live projects for Cambodia", text: "13 AI projects (IBM AI Engineering), 5 full-stack apps and 5 cyber-security tools, all published with live demos." },
 ];
 

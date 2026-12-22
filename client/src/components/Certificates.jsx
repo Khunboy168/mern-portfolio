@@ -37,7 +37,7 @@ function Lightbox({ list, index, setIndex }) {
       <div className="mt-5 text-center" onClick={(e) => e.stopPropagation()}>
         <p className="font-display text-xl font-bold text-white">{c.title}</p>
         <p className="text-sm text-gray-400">{c.issuer}{c.date && ` · ${c.date}`} · {index + 1} / {list.length}</p>
-        {c.verify && <a href={c.verify} target="_blank" rel="noreferrer" className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-cyan-300 hover:text-white"><BadgeCheck size={16} /> Verify on Credly</a>}
+        {c.verify && <a href={c.verify} target="_blank" rel="noreferrer" className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-cyan-300 hover:text-white"><BadgeCheck size={16} /> Verify on {c.verify.includes("credly") ? "Credly" : "Coursera"}</a>}
       </div>
     </motion.div>
   );
@@ -82,7 +82,10 @@ export default function Certificates() {
                 <div className="p-3">
                   <p className={`text-[11px] font-semibold uppercase tracking-widest ${TONE[c.cat]}`}>{c.issuer}</p>
                   <p className="mt-1 font-semibold leading-snug text-white">{c.title}</p>
-                  {c.date && <p className="mt-1 text-xs text-gray-500">{c.date}</p>}
+                  <p className="mt-1 flex items-center gap-2 text-xs text-gray-500">
+                    {c.date}
+                    {c.verify && <span className="inline-flex items-center gap-0.5 text-emerald-300/80"><BadgeCheck size={12} /> Verifiable</span>}
+                  </p>
                 </div>
               </motion.button>
             ))}
