@@ -38,7 +38,7 @@ function Footer() {
   return (
     <footer className="border-t border-white/5">
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-5 py-10 text-sm text-gray-500 md:flex-row md:px-10">
-        <p>© {new Date().getFullYear()} Sin Khun · <span className="font-khmer">ស៊ិន ឃុន</span> · Phnom Penh</p>
+        <p>© {new Date().getFullYear()} Sin Khun · <span className="font-khmer">ស៊ីន ឃុន</span> · Phnom Penh</p>
         <div className="flex items-center gap-4">
           <a href={profile.links.github} target="_blank" rel="noreferrer" aria-label="GitHub" className="hover:text-white"><GithubIcon size={18} /></a>
           <a href={profile.links.linkedin} target="_blank" rel="noreferrer" aria-label="LinkedIn" className="hover:text-white"><LinkedInIcon size={18} /></a>

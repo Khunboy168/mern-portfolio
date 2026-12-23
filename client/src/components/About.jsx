@@ -58,7 +58,7 @@ export default function About() {
           <Reveal className="mt-8 flex items-start gap-4 rounded-2xl border border-white/10 bg-white/[0.03] p-5">
             <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-cyan-400/10 text-cyan-300"><GraduationCap /></span>
             <div>
-              <p className="font-semibold text-white">B.Sc. Information Technology</p>
+              <p className="font-semibold text-white">Bachelor's degree, Management Information Systems (MIS)</p>
               <p className="text-sm text-gray-400">SETEC Institute, Phnom Penh · in progress</p>
             </div>
           </Reveal>

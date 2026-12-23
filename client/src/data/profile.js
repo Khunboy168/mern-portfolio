@@ -1,7 +1,7 @@
 export const profile = {
   name: "Sin Khun",
   short: "Khun",
-  khmer: "ស៊ិន ឃុន",
+  khmer: "ស៊ីន ឃុន",
   location: "Phnom Penh, Cambodia",
   roles: ["AI Engineer", "Full-Stack Developer", "Security Engineer"],
   intro:
