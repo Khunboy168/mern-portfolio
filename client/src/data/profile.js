@@ -89,6 +89,7 @@ export const journey = [
   { date: "Nov 2026", title: "IBM Deep Learning with Keras", text: "Introduction to Deep Learning & Neural Networks with Keras, part of the IBM AI Engineering path." },
   { date: "Dec 2026", title: "Google Cloud AI Agents", text: "12-course professional certificate: building, deploying and orchestrating AI agents on Google Cloud." },
   { date: "Dec 2026", title: "23 live projects for Cambodia", text: "13 AI projects (IBM AI Engineering), 5 full-stack apps and 5 cyber-security tools, all published with live demos." },
+  { date: "Now", title: "AI Integration Developer & Trainer", text: "AI Integration Developer at YAI TexLink (TexLink Technologies) and Trainer at GK SMART Cambodia." },
 ];
 
 export const services = [

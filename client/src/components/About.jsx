@@ -51,7 +51,7 @@ export default function About() {
               a grandmother receiving a fake bank SMS. Each project here starts from one of those, and I write down honestly what works and what doesn't.
             </p>
             <p>
-              At work I build smart-factory software: IoT dashboards, camera systems and AI assistants for garment manufacturing.
+              Today I work as <strong className="text-white">AI Integration Developer at YAI TexLink</strong> and <strong className="text-white">Trainer at GK SMART Cambodia</strong>. At TexLink I build smart-factory software: IoT dashboards, camera systems and AI assistants for garment manufacturing.
             </p>
           </Reveal>
 
