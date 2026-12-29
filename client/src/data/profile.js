@@ -11,7 +11,7 @@ export const profile = {
   links: {
     github: "https://github.com/Khunboy168",
     linkedin: "https://www.linkedin.com/in/sin-khun-1a5a7a375",
-    telegram: "https://t.me/PSKNE1",
+    telegram: "https://t.me/SinKhun168",
     whatsapp: "https://wa.me/855975875054",
     huggingface: "https://huggingface.co/khunpsk",
   },
@@ -60,7 +60,7 @@ export const skills = [
   {
     title: "Full-Stack Web",
     icon: "layers",
-    items: ["React", "Next.js", "Angular", "Tailwind CSS", "Django + DRF", "Node / Express", "Laravel / PHP", "FastAPI", "PostgreSQL", "MySQL", "MongoDB"],
+    items: ["React", "Next.js", "Angular", "Tailwind CSS", "Node / Express", "Laravel / PHP", "FastAPI", "MySQL", "MongoDB"],
   },
   {
     title: "Cyber Security",
@@ -75,8 +75,8 @@ export const skills = [
 ];
 
 export const marquee = [
-  "Python", "PyTorch", "TensorFlow", "Transformers", "LangChain", "React", "Next.js", "Django", "Laravel", "Node.js",
-  "FastAPI", "PostgreSQL", "MongoDB", "Docker", "Tailwind", "ONNX", "Pyodide", "Flutter", "Kali Linux", "OWASP",
+  "Python", "PyTorch", "TensorFlow", "Transformers", "LangChain", "React", "Next.js", "Laravel", "Node.js",
+  "FastAPI", "MySQL", "MongoDB", "Docker", "Tailwind", "ONNX", "Pyodide", "Flutter", "Kali Linux", "OWASP",
 ];
 
 export const journey = [
@@ -84,6 +84,7 @@ export const journey = [
   { date: "Jul 2025", title: "Laravel & ethical hacking", text: "Mastering Laravel and PHP (Board Infinity), and HackerX Ethical Hacking & Cybersecurity." },
   { date: "Aug 2025", title: "Certified Ethical Hacking (v12)", text: "Four-course LearnKarts specialization on Coursera." },
   { date: "Nov 2025", title: "Meta Front-End & Full-Stack", text: "Meta Front-End Developer, Meta React, and the 10-course Meta Full-Stack Developer specialization." },
+  { date: "Jan 2026", title: "Joined YAI TexLink", text: "AI Integration Developer since 5 January 2026: CCTV AI Face Scan, CE AI Motion and AI Media Post." },
   { date: "Mar–Apr 2026", title: "Google AI", text: "Google AI Professional Certificate, Google AI (7 courses) and Gemini Certified Student." },
   { date: "Apr 2026", title: "Cisco Ethical Hacker", text: "Cisco Networking Academy Ethical Hacker course completed." },
   { date: "Nov 2026", title: "IBM Deep Learning with Keras", text: "Introduction to Deep Learning & Neural Networks with Keras, part of the IBM AI Engineering path." },
@@ -95,10 +96,10 @@ export const journey = [
 export const services = [
   { icon: "Bot", title: "AI chatbots & assistants", text: "A chatbot for your website or Telegram that answers from your own documents, prices or policies, and hands hard questions to a person.", tags: ["RAG", "LangChain", "Telegram"], proof: ["chbab", "chumnuoy", "kasekor"] },
   { icon: "BrainCircuit", title: "Custom AI models", text: "Prediction, image recognition and Khmer-language models trained on your data, delivered as a simple web page your team can use.", tags: ["PyTorch", "Keras", "scikit-learn"], proof: ["cassavaguard", "aksar", "scamshield"] },
-  { icon: "Store", title: "Business web apps", text: "POS, stock, booking, school and clinic systems with logins, roles, reports and two currencies (USD and riel).", tags: ["React", "Django", "Laravel"], proof: ["hangpos", "sala", "sokhacare"] },
-  { icon: "Globe", title: "Websites & landing pages", text: "Fast, modern websites that look good on phones and are easy to find on Google, in Khmer or English.", tags: ["React", "Next.js", "SEO"], proof: ["yaikh", "phsar", "setec-site"] },
+  { icon: "Store", title: "Business web apps", text: "POS, stock, booking, school and clinic systems with logins, roles, reports and two currencies (USD and riel).", tags: ["React", "Laravel", "MySQL"], proof: ["hangpos", "sala", "sokhacare"] },
+  { icon: "Globe", title: "Websites & landing pages", text: "Fast, modern websites that look good on phones and are easy to find on Google, in Khmer or English.", tags: ["React", "Next.js", "SEO"], proof: ["phsar", "setec-site"] },
   { icon: "ShieldCheck", title: "Website security checks", text: "A check of your own website or app for common weaknesses (OWASP Top 10), with a plain-language report and fixes.", tags: ["OWASP", "Pen testing", "Hardening"], proof: ["robang", "yam", "kampeng"] },
-  { icon: "Workflow", title: "Automation & integrations", text: "Connect your tools: APIs, dashboards, Telegram bots, IoT data and scheduled reports, so repetitive work runs by itself.", tags: ["APIs", "IoT", "Bots"], proof: ["ecoboard", "camhub", "media-post"] },
+  { icon: "Workflow", title: "Automation & integrations", text: "Connect your tools: APIs, dashboards, Telegram bots and scheduled reports, so repetitive work runs by itself.", tags: ["APIs", "Dashboards", "Bots"], proof: ["media-post", "ai-face-scan"] },
 ];
 
 export const process = [

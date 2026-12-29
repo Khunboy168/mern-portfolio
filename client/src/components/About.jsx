@@ -42,8 +42,8 @@ export default function About() {
           <SectionHeader eyebrow="About" title={<>Building for the people <span className="grad-text">around me</span></>} />
           <Reveal className="space-y-5 text-lg leading-relaxed text-gray-400">
             <p>
-              I'm Khun, a developer from Phnom Penh with <strong className="text-white">3+ years</strong> of hands-on work across the stack.
-              I started with PHP and Laravel, moved into React and Node, and now work across <strong className="text-white">AI engineering</strong>,
+              I'm Khun, a developer from Phnom Penh with <strong className="text-white">3+ years</strong> of hands-on work in full-stack web development.
+              I started with PHP and Laravel, moved into React and Node, and in 2026 I added <strong className="text-white">AI engineering</strong>. Today I work across AI,
               <strong className="text-white"> full-stack development</strong> and <strong className="text-white">cyber security</strong>.
             </p>
             <p>
@@ -51,7 +51,7 @@ export default function About() {
               a grandmother receiving a fake bank SMS. Each project here starts from one of those, and I write down honestly what works and what doesn't.
             </p>
             <p>
-              Today I work as <strong className="text-white">AI Integration Developer at YAI TexLink</strong> and <strong className="text-white">Trainer at GK SMART Cambodia</strong>. At TexLink I build smart-factory software: IoT dashboards, camera systems and AI assistants for garment manufacturing.
+              Right now I am <strong className="text-white">AI Integration Developer at YAI TexLink</strong> and <strong className="text-white">Trainer at GK SMART Cambodia</strong>. At TexLink I work on three AI projects: CCTV AI Face Scan, CE AI Motion and AI Media Post.
             </p>
           </Reveal>
 

@@ -239,6 +239,9 @@
         .cert-year { font-size: 12px; font-weight: 700; color: #06b6d4; margin: 10px 0 2px; }
         .cert-list { line-height: 1.6; }
         .cert-list a { color: #06b6d4; font-size: 12px; text-decoration: none; }
+        .cert-list a.cert strong { color: #0e7490; font-size: 14px; text-decoration: underline; text-decoration-color: #a5f3fc; text-underline-offset: 3px; }
+        .cert-list a.cert:hover strong { text-decoration-color: currentColor; }
+        .cert-hint { font-size: 12px; color: #64748b; margin: -10px 0 0; }
         .toolbar { max-width: 900px; margin: 0 auto 16px; display: flex; justify-content: flex-end; gap: 10px; }
         .toolbar a, .toolbar button { font: 600 13px Inter, sans-serif; padding: 9px 16px; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #0f172a; cursor: pointer; text-decoration: none; }
         .toolbar .primary { background: #0f172a; color: #fff; border-color: #0f172a; }
@@ -278,7 +281,7 @@
                 </div>
                 <div class="contact-item">
                     <span class="contact-label">Telegram</span>
-                    <span class="contact-value"><a href="https://t.me/PSKNE1">@PSKNE1</a></span>
+                    <span class="contact-value"><a href="https://t.me/SinKhun168">@SinKhun168</a></span>
                 </div>
                 <div class="contact-item">
                     <span class="contact-label">LinkedIn</span>
@@ -305,16 +308,16 @@
                 </div>
                 <p class="skill-group">Full-Stack Web</p>
                 <div class="skills-list">
-                    <span class="skill-badge">React</span><span class="skill-badge">Next.js</span><span class="skill-badge">Django + DRF</span>
+                    <span class="skill-badge">React</span><span class="skill-badge">Next.js</span>
                     <span class="skill-badge">Node / Express</span><span class="skill-badge">Laravel / PHP</span><span class="skill-badge">FastAPI</span>
-                    <span class="skill-badge">PostgreSQL</span><span class="skill-badge">MySQL</span><span class="skill-badge">MongoDB</span>
+                    <span class="skill-badge">MySQL</span><span class="skill-badge">MongoDB</span>
                     <span class="skill-badge">Tailwind CSS</span>
                 </div>
                 <p class="skill-group">Security &amp; Tools</p>
                 <div class="skills-list">
                     <span class="skill-badge">Ethical hacking</span><span class="skill-badge">OWASP Top 10</span><span class="skill-badge">Log analysis</span>
                     <span class="skill-badge">MITRE ATT&amp;CK</span><span class="skill-badge">Docker</span><span class="skill-badge">Linux</span>
-                    <span class="skill-badge">Git / CI</span><span class="skill-badge">IoT integration</span>
+                    <span class="skill-badge">Git / CI</span>
                 </div>
             </div>
 
@@ -338,13 +341,12 @@
             <div class="content-section">
                 <h2>Profile</h2>
                 <p class="summary-text">
-                    AI Integration Developer at YAI TexLink and Trainer at GK SMART Cambodia, with 3+ years of hands-on work across AI engineering, full-stack web development and cyber security.
+                    AI Integration Developer at YAI TexLink and Trainer at GK SMART Cambodia, with 3+ years of hands-on experience in full-stack web development. I started working in AI in 2026.
                     I build tools for real problems in Cambodia and publish them with live demos: 13 AI projects (one per course of the IBM AI Engineering path),
-                    5 Django + React apps and 5 defensive security tools. At work I build smart-factory software for garment manufacturing:
-                    IoT dashboards, camera systems and AI assistants. I care about honest results, secure code and interfaces people can actually use.
+                    5 Django + React apps and 5 defensive security tools. I care about honest results, secure code and interfaces people can actually use.
                 </p>
                 <div class="stat-row">
-                    <div class="stat"><b>42</b><span>Projects</span></div>
+                    <div class="stat"><b>39</b><span>Projects</span></div>
                     <div class="stat"><b>25</b><span>Live demos</span></div>
                     <div class="stat"><b>18</b><span>Certificates</span></div>
                 </div>
@@ -357,12 +359,12 @@
                         <h3 class="project-title">AI Integration Developer · YAI TexLink</h3>
                         <a href="https://yaikh.com" class="project-link">yaikh.com ↗</a>
                     </div>
-                    <p class="project-tech">TexLink Technologies Co., Ltd. • YAIKH smart-factory platform • Present</p>
-                    <p class="project-tech">Laravel • PHP • MySQL • React • Next.js • LangGraph • FastAPI • Flutter • IoT</p>
+                    <p class="project-tech">TexLink Technologies Co., Ltd. • 5 Jan 2026 – Present</p>
+                    <p class="project-tech">Python • Computer vision • Face recognition • LangGraph • FFmpeg</p>
                     <ul class="project-bullets">
-                        <li><b>Eco-Board IoT platform:</b> modular Laravel system for factory management (HR, quality, e-invoice, vehicle booking, IoT dashboards) with real-time worker line scanning.</li>
-                        <li><b>YAIKH AI dashboard and website:</b> premium React front end with an AI chatbot and animated 3D touches.</li>
-                        <li><b>YAI-Bot</b> (team): multi-agent LangGraph assistant for staff; <b>CamHub:</b> camera hub with recording and AI alerts; <b>Y IE app:</b> Flutter app for operation-video time studies.</li>
+                        <li><b>CCTV AI Face Scan:</b> records staff attendance from face-recognition cameras and shows it in the YAIKH dashboard.</li>
+                        <li><b>CE AI Motion:</b> studies sewing videos to find work cycles and hand motions, to help measure standard time (SMV).</li>
+                        <li><b>AI Media Post:</b> automatic pipeline that writes the script, makes images and voice, and edits videos for social media.</li>
                     </ul>
                 </div>
                 <div class="project-item">
@@ -422,36 +424,37 @@
                 <ul class="mini-list">
                     <li><b>Khmouch Prek</b> — co-op Khmer folk-horror game on Roblox (Luau), prologue and five chapters.</li>
                     <li><b>Agentic Terminal</b> — local AI IDE for Windows on VSCodium with Ollama or cloud models.</li>
-                    <li><b>Second Brain Content AI</b> — local pipeline that writes, illustrates, narrates and edits short videos.</li>
                     <li><b>Khmer Voice Lab</b>, <b>AI-Vision</b>, <b>SK Tech Platform</b>, <b>OmniKhun</b> security labs, plus coursework apps in Angular, React and Laravel.</li>
                 </ul>
             </div>
 
             <div class="content-section">
                 <h2>Certifications</h2>
+                <p class="cert-hint">Click a certificate name to open and check it.</p>
                 <p class="cert-year">2026</p>
                 <ul class="cert-list">
-                    <li><strong>Google Cloud AI Agents: From Foundations to Enterprise Scale</strong> — Google Cloud, Dec 2026 · <a href="https://coursera.org/verify/professional-cert/A43H1TYHCBWJ">verify</a></li>
-                    <li><strong>Introduction to Deep Learning &amp; Neural Networks with Keras</strong> — IBM, Nov 2026 · <a href="https://coursera.org/verify/UX7S16M0XKFS">verify</a></li>
-                    <li><strong>Ethical Hacker</strong> — Cisco Networking Academy, Apr 2026 · <a href="https://www.credly.com/badges/cf6507af-20ed-470f-bca4-54fe348fbdf3">verify</a></li>
-                    <li><strong>Networking Basics</strong> and <strong>Introduction to Cybersecurity</strong> — Cisco Networking Academy, Apr 2026 · <a href="https://www.credly.com/users/sin-khun/badges">verify</a></li>
-                    <li><strong>Google AI Professional Certificate</strong> — Google, Apr 2026 · <a href="https://www.credly.com/go/vNtdhypR">verify</a></li>
-                    <li><strong>Google AI</strong> (7 courses) — Google, Mar 2026 · <a href="https://coursera.org/verify/professional-cert/1QDN91SOWYOP">verify</a></li>
-                    <li><strong>Gemini Certified Student</strong> — Google for Education, Mar 2026</li>
+                    <li><a class="cert" href="https://coursera.org/verify/professional-cert/A43H1TYHCBWJ" target="_blank" rel="noopener"><strong>Google Cloud AI Agents: From Foundations to Enterprise Scale</strong></a> — Google Cloud, Dec 2026</li>
+                    <li><a class="cert" href="https://coursera.org/verify/UX7S16M0XKFS" target="_blank" rel="noopener"><strong>Introduction to Deep Learning &amp; Neural Networks with Keras</strong></a> — IBM, Nov 2026</li>
+                    <li><a class="cert" href="https://www.credly.com/badges/cf6507af-20ed-470f-bca4-54fe348fbdf3" target="_blank" rel="noopener"><strong>Ethical Hacker</strong></a> — Cisco Networking Academy, Apr 2026</li>
+                    <li><a class="cert" href="https://www.credly.com/badges/a7d39f40-65e7-4a8d-87c7-c29d690208bc" target="_blank" rel="noopener"><strong>Networking Basics</strong></a> — Cisco Networking Academy, Apr 2026</li>
+                    <li><a class="cert" href="https://www.credly.com/badges/1c696ade-0fd1-43a3-853a-3094b4aedf13" target="_blank" rel="noopener"><strong>Introduction to Cybersecurity</strong></a> — Cisco Networking Academy, Apr 2026</li>
+                    <li><a class="cert" href="https://www.credly.com/go/vNtdhypR" target="_blank" rel="noopener"><strong>Google AI Professional Certificate</strong></a> — Google, Apr 2026</li>
+                    <li><a class="cert" href="https://coursera.org/verify/professional-cert/1QDN91SOWYOP" target="_blank" rel="noopener"><strong>Google AI</strong></a> (7 courses) — Google, Mar 2026</li>
+                    <li><a class="cert" href="https://sin-khun.vercel.app/certs/gemini-certified-student.webp" target="_blank" rel="noopener"><strong>Gemini Certified Student</strong></a> — Google for Education, Mar 2026</li>
                 </ul>
                 <p class="cert-year">2025</p>
                 <ul class="cert-list">
-                    <li><strong>Meta Full-Stack Developer</strong> (10 courses) — Meta, Nov 2025 · <a href="https://coursera.org/verify/specialization/DELMQZP104N3">verify</a></li>
-                    <li><strong>Meta Front-End Developer</strong> (9 courses) — Meta, Nov 2025 · <a href="https://coursera.org/verify/professional-cert/ICEEE68A10Y7">verify</a></li>
-                    <li><strong>Meta React</strong> — Meta, Nov 2025 · <a href="https://coursera.org/verify/specialization/I93UX3LINTLC">verify</a></li>
-                    <li><strong>Certified Ethical Hacking (v12)</strong> — LearnKarts, Aug 2025 · <a href="https://coursera.org/verify/specialization/0DN042WIF7RM">verify</a></li>
-                    <li><strong>Ethical Hacking &amp; Cybersecurity</strong> — HackerX, Jul 2025</li>
-                    <li><strong>Master Full-Stack Web Development with Laravel &amp; PHP</strong> — Board Infinity, Jul 2025 · <a href="https://coursera.org/verify/9D86MX43OYAE">verify</a></li>
+                    <li><a class="cert" href="https://coursera.org/verify/specialization/DELMQZP104N3" target="_blank" rel="noopener"><strong>Meta Full-Stack Developer</strong></a> (10 courses) — Meta, Nov 2025</li>
+                    <li><a class="cert" href="https://coursera.org/verify/professional-cert/ICEEE68A10Y7" target="_blank" rel="noopener"><strong>Meta Front-End Developer</strong></a> (9 courses) — Meta, Nov 2025</li>
+                    <li><a class="cert" href="https://coursera.org/verify/specialization/I93UX3LINTLC" target="_blank" rel="noopener"><strong>Meta React</strong></a> — Meta, Nov 2025</li>
+                    <li><a class="cert" href="https://coursera.org/verify/specialization/0DN042WIF7RM" target="_blank" rel="noopener"><strong>Certified Ethical Hacking (v12)</strong></a> — LearnKarts, Aug 2025</li>
+                    <li><a class="cert" href="https://sin-khun.vercel.app/certs/cybersecurity-and-ethical-hacking.webp" target="_blank" rel="noopener"><strong>Ethical Hacking &amp; Cybersecurity</strong></a> — HackerX, Jul 2025</li>
+                    <li><a class="cert" href="https://coursera.org/verify/9D86MX43OYAE" target="_blank" rel="noopener"><strong>Master Full-Stack Web Development with Laravel &amp; PHP</strong></a> — Board Infinity, Jul 2025</li>
                 </ul>
                 <p class="cert-year">Earlier</p>
                 <ul class="cert-list">
-                    <li><strong>Network &amp; Cybersecurity Foundation</strong> — SALA CYBER, Oct 2024</li>
-                    <li><strong>React Development</strong> — Master IT</li>
+                    <li><a class="cert" href="https://sin-khun.vercel.app/certs/network-and-cybersecurity-foundation.webp" target="_blank" rel="noopener"><strong>Network &amp; Cybersecurity Foundation</strong></a> — SALA CYBER, Oct 2024</li>
+                    <li><a class="cert" href="https://sin-khun.vercel.app/certs/react-certificate.webp" target="_blank" rel="noopener"><strong>React Development</strong></a> — Master IT</li>
                 </ul>
             </div>
 

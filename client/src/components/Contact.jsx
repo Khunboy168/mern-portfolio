@@ -62,7 +62,7 @@ export default function Contact() {
 
   const channels = [
     { Icon: Mail, label: "Email", value: profile.email, href: `mailto:${profile.email}`, extra: <CopyEmail /> },
-    { Icon: TelegramIcon, label: "Telegram", value: "@PSKNE1", href: profile.links.telegram },
+    { Icon: TelegramIcon, label: "Telegram", value: "@SinKhun168", href: profile.links.telegram },
     { Icon: WhatsAppIcon, label: "WhatsApp", value: profile.phone, href: profile.links.whatsapp },
     { Icon: LinkedInIcon, label: "LinkedIn", value: "Sin Khun", href: profile.links.linkedin },
   ];
